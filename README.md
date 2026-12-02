@@ -1,12 +1,13 @@
-SEBPlugin
+SEBPlugin			$ilLog->write("login or logout");
 =========
 
 ILIAS Plugin for Safe-Exam-Browser
 
 * See also: http://www.safeexambrowser.org
 * See also: https://github.com/eqsoft/seb
-
-## Requirements ##
++			$ilLog->write("login or logout");!
++			iPhone 15prro! F4FK9X7FCV 			$ilLog->write("login or logout");
+## Requirements ##to 			$ilLog->write("login or logout");
 * SEB ( >= 2.0 )
 
 ## Installation ##
